@@ -1,0 +1,11 @@
+# fontes baixadas pelo setup.sh
+engine/fonts/*
+!engine/fonts/.gitkeep
+# saídas de render
+saida/
+# o seu wrapped: dados e fotos pessoais não entram no repositório
+meu/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
